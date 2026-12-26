@@ -1,6 +1,15 @@
 .empty,.toolGrid li{display:flex;align-items:center}
 .empty{gap:16px;margin-top:20px}
 .empty svg{color:var(--accent);flex:none}
+.timeline{list-style:none;margin:24px 0 0;padding:0 0 0 26px;border-left:1px solid var(--line);display:grid;gap:28px}
+.timeline>li{position:relative}
+.timeline>li:before{content:"";position:absolute;left:-31px;top:9px;width:9px;height:9px;background:var(--accent);outline:4px solid var(--ivory,#f6edd9);transform:rotate(45deg)}
+.roleHead{display:flex;justify-content:space-between;align-items:baseline;gap:12px 24px;flex-wrap:wrap}
+.roleHead h3{margin:0;font-size:23px}
+.roleHead strong{color:var(--accent);font-weight:600;font-size:17px}
+.roleHead span{font-size:14px;color:#6d4227;font-style:italic}
+.timeline p{margin:8px 0 0;max-width:68ch;font-size:17px}
+.timeline .stack{margin:10px 0 0}
 .toolGrid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);padding:0;gap:10px;margin:22px 0 0}
 .toolGrid li{gap:10px;padding:17px 10px;background:#fffbef66;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:12px}
 @media(max-width:650px){
@@ -9,4 +18,8 @@
   .toolGrid svg{width:19px}
   .empty{align-items:flex-start}
   .empty svg{margin-top:3px}
+  .timeline{padding-left:20px;gap:22px}
+  .timeline>li:before{left:-25px}
+  .roleHead h3{font-size:20px}
+  .timeline p{font-size:16px}
 }

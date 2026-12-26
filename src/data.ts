@@ -5,6 +5,27 @@ export const profile = {
   resume: '/resume/Nguyen-Tien-Dat-Resume.pdf',
 }
 
+export type WorkEntry = {
+  role: string
+  company: string
+  period: string
+  location?: string
+  summary: string
+  stack?: string[]
+}
+
+// Add roles here (newest first) to automatically render a work timeline in Chapter I.
+// Example:
+// {
+//   role: 'Data Engineer Intern',
+//   company: 'Company A',
+//   period: 'Jun 2026 – Present',
+//   location: 'Ho Chi Minh City',
+//   summary: 'Built PySpark and dbt pipelines for daily reporting marts.',
+//   stack: ['Python', 'PySpark', 'dbt'],
+// }
+export const experience: WorkEntry[] = []
+
 export const stages = [
   { name: 'Ingest', title: 'Keep the source traceable', tools: ['Python', 'Kafka', 'Airflow'], text: 'I collect API responses, files and event streams. I keep a raw copy with its source and arrival time so I can replay a batch or trace an unexpected value.' },
   { name: 'Transform', title: 'Catch bad data early', tools: ['PySpark', 'Delta Lake', 'dbt'], text: 'I check schemas, standardize values and remove duplicates. I set aside records that fail validation so I can inspect them without blocking the rest of the pipeline.' },
