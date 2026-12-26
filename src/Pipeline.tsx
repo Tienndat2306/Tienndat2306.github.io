@@ -96,7 +96,7 @@ function Assembly(props:Props){
 }
 export default function Pipeline(props:Props){
   return <Canvas orthographic camera={{position:[0,6,9],zoom:45,near:.1,far:100}} dpr={[1,2]} frameloop="demand"
-    fallback={<img className="preview" alt="" src="/images/pipeline.webp"/>}>
+    fallback={<img className="preview" alt="" src="/images/pipeline.webp" width={1070} height={628}/>}>
     <hemisphereLight args={['#ffffff','#f6cc8c',1.65]}/>
     <directionalLight position={[-4,7,3]} intensity={2.1}/>
     <directionalLight position={[3,4,-5]} intensity={1.4}/>

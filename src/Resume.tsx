@@ -18,7 +18,7 @@ const resume:Chapter[]=[
       section('Academic award','Excellent Academic Scholarship, HUIT · Semester 2, 2024–2025.'),
       section('Languages','English · TOEIC 825'),
       <section key="contact"><h3>Contact</h3><p><a href={'mailto:'+profile.email}>{profile.email}</a></p>
-        <a href={profile.github}>GitHub ↗</a> · <a href={profile.linkedin}>LinkedIn ↗</a></section>,
+        <a href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a> · <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a></section>,
     ],
   },
   {

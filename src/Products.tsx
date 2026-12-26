@@ -9,6 +9,7 @@ const products = [
   {
     id:'pathfill-ai', title:'PathFill AI', kind:'Logic puzzle',
     url:'https://pathfill-ai.onrender.com/', repo:'pathfill-ai',
+    note:'Hosted on Render free tier — initial wake-up may take ~30s.',
     summary:'One continuous path · 10 AI solvers',
     stack:['Python','FastAPI','React','OR-Tools'],
     intro:'Start at 1 and visit the numbered checkpoints in order. Cover every open square exactly once, without crossing a wall or retracing your path.',
@@ -51,6 +52,7 @@ export const productChapters:Chapter[]=products.map(product=>{
         <a href={url} target="_blank" rel="noreferrer">Open app <ArrowUpRight size={16}/></a>
         <a href={profile.github+'/'+repo} target="_blank" rel="noreferrer"><Github size={15}/>GitHub</a>
       </div>
+      {product.note && <p className="hostNote">{product.note}</p>}
     </div>,
     <div key="introText" className="initial"><p>{intro}</p></div>,
     <section key="guide"><h3>What to try</h3><p>{detail}</p></section>,
@@ -67,7 +69,7 @@ export const productChapters:Chapter[]=products.map(product=>{
 
 export function Products(){
   return <section className="section" id="products">
-    <div className="sectionTitle"><h2><small>Chapter III</small>Live products</h2></div>
+    <div className="sectionTitle"><h2><small>Chapter II</small>Live products</h2></div>
     <Book chapters={productChapters} featured={productChapters.map(p=>p.id)} products/>
   </section>
 }

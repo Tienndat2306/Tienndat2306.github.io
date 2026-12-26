@@ -81,7 +81,7 @@
 .endPaper i{font:italic 56px Georgia,serif}
 .endPaper span{letter-spacing:.15em;text-transform:uppercase;font-size:13px}
 .closing{background:linear-gradient(90deg,#c6a069,#fff 6%);min-height:min-content}
-.closing img{width:56px}
+.closing img{width:56px;height:auto}
 .closing h3{font-size:clamp(28px,3vw,44px);margin:0}
 .closing button{font-size:14px;border-top:1px solid var(--line);padding-top:14px}
 @media(max-width:959px){

@@ -1,5 +1,5 @@
 import { Component, lazy, Suspense, useLayoutEffect, useState, type ReactNode } from 'react'
-import { ArrowDown, ArrowUp, ArrowUpRight, Box, ChevronLeft, ChevronRight, FileText, Github, Linkedin, Mail, MapPin, Database, Layers3, Boxes, ChartColumn } from 'lucide-react'
+import { ArrowDown, ArrowUp, ArrowUpRight, Box, Check, ChevronLeft, ChevronRight, Copy, FileText, Github, Linkedin, Mail, MapPin, Database, Layers3, Boxes, ChartColumn } from 'lucide-react'
 import { Resume } from './Resume'
 import { Products, productChapters } from './Products'
 import { Projects } from './Projects'
@@ -20,7 +20,7 @@ function PipelineDemo() {
   const [supported] = useState(() => typeof WebGL2RenderingContext !== 'undefined')
   const [enabled, enable] = useState(() => matchMedia('(min-width:960px) and (prefers-reduced-motion:no-preference)').matches)
   const Icon = icons[active]
-  const preview = <img className="preview" src="/images/pipeline.webp" alt="" />
+  const preview = <img className="preview" src="/images/pipeline.webp" width={1070} height={628} alt="" />
   return <section className="demo" aria-label="My data engineering workflow">
     <div className="tools">
       <span><i>Fig. I</i> How I build data pipelines</span>
@@ -50,12 +50,27 @@ function PipelineDemo() {
   </section>
 }
 
+function CopyEmail({email}:{email:string}){
+  const [copied,setCopied]=useState(false)
+  async function copy(){
+    try{
+      await navigator.clipboard.writeText(email)
+      setCopied(true)
+      setTimeout(()=>setCopied(false),2000)
+    }catch{
+      window.location.href='mailto:'+email
+    }
+  }
+  return <button type="button" className="copyEmail" onClick={copy} aria-live="polite">
+    {copied ? <><Check size={15}/>Copied</> : <><Copy size={15}/>Copy email</>}
+  </button>
+}
+
 function Header({reading,products}:{reading:boolean,products:boolean}){
   return <header>
     <div className="wrap bar">
-      <a className="brand" href="#main"><img src="/mark.svg" alt=""/>Nguyen Tien Dat</a>
+      <a className="brand" href="#main"><img src="/mark.svg" width={64} height={64} alt=""/>Nguyen Tien Dat</a>
       <nav aria-label="Main">
-        <a href="#work">Work</a>
         <a href="#projects">Projects</a>
         <a href="#products" aria-current={products?"location":undefined}>Products</a>
         <a href="#about">About</a>
@@ -99,7 +114,7 @@ export default function App(){
             <a className="primary" href="#projects">View projects <ArrowDown size={18}/></a>
             <a className="secondary" href="#resume"><FileText size={18}/>View resume</a>
           </div>
-          <div className="social"><a href={profile.github}><Github/>GitHub</a><a href={profile.linkedin}><Linkedin/>LinkedIn</a><a href={'mailto:'+profile.email}><Mail/>Email</a></div>
+          <div className="social"><a href={profile.github} target="_blank" rel="noreferrer"><Github/>GitHub</a><a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin/>LinkedIn</a><a href={'mailto:'+profile.email}><Mail/>Email</a></div>
         </div>
         <PipelineDemo/>
       </div>
@@ -110,12 +125,13 @@ export default function App(){
       </div>
     </main>
     <footer id="contact"><div className="wrap section">
-      <div className="sectionTitle"><h2><small>Chapter V</small>Get in touch</h2><a href="#main" aria-label="Back to top"><ArrowUp/></a></div>
+      <div className="sectionTitle"><h2><small>Chapter IV</small>Get in touch</h2><a href="#main" aria-label="Back to top"><ArrowUp/></a></div>
       <p>Interested in discussing a data engineering internship or one of my projects?</p>
       <div className="actions">
         <a href={'mailto:'+profile.email}><Mail size={18}/>{profile.email}</a>
-        <a href={profile.linkedin}>LinkedIn <ArrowUpRight size={16}/></a>
-        <a href={profile.github}>GitHub <ArrowUpRight size={16}/></a>
+        <CopyEmail email={profile.email}/>
+        <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={16}/></a>
+        <a href={profile.github} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={16}/></a>
       </div>
       <span><MapPin size={16}/> Ho Chi Minh City, Vietnam</span>
     </div></footer>

@@ -37,7 +37,7 @@ The interface borrows from antique printed books. Georgia and Times New Roman ar
 - **src/Projects.tsx** sets the three featured projects in display order through the highlights array. Each value matches the image ID of a project. Additional entries go into the chapter list without displacing the featured projects.
 - **src/Resume.tsx** contains the English resume chapters. Update the text alongside the source PDF when the resume changes. The phone number remains in the PDF only.
 - **src/volume.css** controls the shared cover layout and section headings.
-- **src/About.tsx** contains a profile and a labeled grid of technology icons. **src/projects.css** styles Work and tools. **src/book.css** styles the reader.
+- **src/About.tsx** contains a profile and a labeled grid of technology icons. **src/projects.css** styles the tools grid. **src/book.css** styles the reader.
 - **src/Pipeline.tsx** uses Three.js and React Three Fiber 9 with an orthographic camera, procedural meshes, pointer selection and on-demand rendering. Vite loads this module separately. The camera stays fixed and the page retains scrolling.
 - **src/index.css** defines responsive layout, focus styles and motion preferences. Below 960 CSS pixels or with reduced motion, visitors start with the local WebP preview. The stage buttons work independently of WebGL.
 - **public/images** contains the static model preview and original dashboard screenshots. The case studies include English captions.
@@ -64,7 +64,7 @@ Update the catalog in `src/Products.tsx`. Each entry has a stable ID, a public U
 | --- | --- | --- |
 | [E-commerce Sentiment Intelligence](https://github.com/Tienndat2306/Sentiment_Analysis_of_Online_Product_Reviews) | Personal project. The 5,472 potential conflicts require human review. LinearSVC results describe a separate holdout evaluation. | assets/ (6 dashboard tabs) |
 | [CineMatch](https://github.com/Tienndat2306/CineMatch) | Personal project. The case study uses model and test counts because the catalog size varies across sources. | docs/screenshots/ (4 screens) |
-| [Real-Time Fraud Detection](https://github.com/Tienndat2306/Fraud_Detetion_with_Apache_Flink) | Team project. Precision and recall were measured on 2,000 simulated transactions. | results/ (Flink job graph and alert dashboard) |
+| [Real-Time Fraud Detection](https://github.com/Tienndat2306/Fraud_Detetion_with_Apache_Flink) | Personal project. Precision and recall were measured on 2,000 simulated transactions. | results/ (Flink job graph and alert dashboard) |
 | [Deepfake Video Detection](https://github.com/Tienndat2306/Deepfake_Detection) | Reported metrics cover 2,055 held-out videos. The dashboard and archive illustrate the research demo. | docs/images/ (dashboard, archive, training curves, ROC and confusion matrix) |
 | [ScoutMetric Pro](https://github.com/Tienndat2306/ScoutMetric_Football_Player_25-26_Clustering) | The dataset contains 2,141 player records. Scores describe cluster separation on the specified filtered subsets. | dashboard/ (2 working screens) and app/templates/screen.png (design prototype) |
 

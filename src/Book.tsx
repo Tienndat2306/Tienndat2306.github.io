@@ -128,13 +128,13 @@ export function Book({chapters,featured=[],resume=false,products=false}:BookProp
         {resume ? <>Data<br/><i>Resume</i></> :
           products ? <>Live<br/><i>Products</i></> : <>Portfolio<br/><i>Projects</i></>}
       </div>
-      <img className="rose" src="/compass.svg" alt=""/>
+      <img className="rose" src="/compass.svg" width={320} height={320} alt=""/>
       <div className="coverNote">Open book <ChevronRight/></div>
     </button>
     {compact && !resume && featuredList}
   </div>
   const closing=<div className="closing">
-    <img src="/mark.svg" alt=""/>
+    <img src="/mark.svg" width={64} height={64} alt=""/>
     <h3>Thanks for reading.</h3>
     <p>Have a question about a pipeline or an opportunity to work together?</p>
     <a href="#contact">Get in touch <ArrowUpRight size={17}/></a>

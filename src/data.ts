@@ -58,7 +58,7 @@ export const projects = [
     stack: 'Java · Kafka · Apache Flink · Docker',
     metric: '2,000 simulated transactions',
     problem: 'Which transaction sequences should trigger a fraud alert?',
-    method: 'Our Flink job reads a labeled transaction simulator. It merges alerts from keyed state, ten-second event-time windows and Flink CEP before writing to CSV and streaming to Kafka.',
+    method: 'I built a Flink job that reads a labeled transaction simulator. It merges alerts from keyed state, ten-second event-time windows and Flink CEP before writing to CSV and streaming to Kafka.',
     result: 'Of 936 labeled fraud cases in 2,000 simulated transactions, the rules detected 458 and missed 478. Matching alerts to transactions by account and time gave 85.45% precision, 48.93% recall and 62.23% F1.',
     limit: 'The evaluator matches each alert to one unclaimed transaction less than 500 ms away. It skips unmatched alerts. Results on simulated data may differ from real traffic.',
   },

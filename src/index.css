@@ -12,7 +12,7 @@ header{position:sticky;top:0;background:#f6edd9;border-bottom:1px solid var(--li
 .bar,nav,.actions,.social,.tools,.infoTop,.sectionTitle,.infoTop span,.tools span,footer span{display:flex;align-items:center}
 .bar{height:80px;gap:46px}
 .brand{font-size:21px;letter-spacing:-.04em;color:#35261c;font-weight:750;margin-right:auto}
-.brand img{width:37px}
+.brand img{width:37px;height:auto}
 nav{gap:38px}
 nav a,.social a{font-size:15px;color:#432f22}
 .resume,.secondary,.primary{border:1px solid #a88456;background:white;color:#35261c;border-radius:10px;padding:11px 20px}
