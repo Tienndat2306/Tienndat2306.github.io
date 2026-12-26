@@ -37,7 +37,7 @@ The interface borrows from antique printed books. Georgia and Times New Roman ar
 - **src/Projects.tsx** sets the three featured projects in display order through the highlights array. Each value matches the image ID of a project. Additional entries go into the chapter list without displacing the featured projects.
 - **src/Resume.tsx** contains the English resume chapters. Update the text alongside the source PDF when the resume changes. The phone number remains in the PDF only.
 - **src/volume.css** controls the shared cover layout and section headings.
-- **src/About.tsx** contains a profile and a labeled grid of technology icons. **src/projects.css** styles the tools grid. **src/book.css** styles the reader.
+- **src/About.tsx** contains a profile and a labeled grid of technology icons. **src/projects.css** styles Work and tools. **src/book.css** styles the reader.
 - **src/Pipeline.tsx** uses Three.js and React Three Fiber 9 with an orthographic camera, procedural meshes, pointer selection and on-demand rendering. Vite loads this module separately. The camera stays fixed and the page retains scrolling.
 - **src/index.css** defines responsive layout, focus styles and motion preferences. Below 960 CSS pixels or with reduced motion, visitors start with the local WebP preview. The stage buttons work independently of WebGL.
 - **public/images** contains the static model preview and original dashboard screenshots. The case studies include English captions.

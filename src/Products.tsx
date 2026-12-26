@@ -69,7 +69,7 @@ export const productChapters:Chapter[]=products.map(product=>{
 
 export function Products(){
   return <section className="section" id="products">
-    <div className="sectionTitle"><h2><small>Chapter II</small>Live products</h2></div>
+    <div className="sectionTitle"><h2><small>Chapter III</small>Live products</h2></div>
     <Book chapters={productChapters} featured={productChapters.map(p=>p.id)} products/>
   </section>
 }

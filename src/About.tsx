@@ -12,7 +12,7 @@ const tools = [
 export function About(){
   return <section id="about" className="section about">
     <div>
-      <h2><small>Chapter III</small>About me</h2>
+      <h2><small>Chapter IV</small>About me</h2>
       <p>I'm Dat, a final-year Information Technology student specializing in Data Science at Ho Chi Minh City University of Industry and Trade (HUIT), class of 2027.</p>
       <p>I'm interested in what happens to data between collection and a decision. For my review dashboard, I traced disagreements between star ratings and written feedback. For CineMatch, I tracked how a changing catalog affects recommendations.</p>
       <p>I like building pipelines I can rerun and check. That means keeping the original records, testing transformations and evaluating models on data they haven't seen.</p>

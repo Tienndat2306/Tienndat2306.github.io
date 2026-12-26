@@ -71,6 +71,7 @@ function Header({reading,products}:{reading:boolean,products:boolean}){
     <div className="wrap bar">
       <a className="brand" href="#main"><img src="/mark.svg" width={64} height={64} alt=""/>Nguyen Tien Dat</a>
       <nav aria-label="Main">
+        <a href="#work">Work</a>
         <a href="#projects">Projects</a>
         <a href="#products" aria-current={products?"location":undefined}>Products</a>
         <a href="#about">About</a>
@@ -125,7 +126,7 @@ export default function App(){
       </div>
     </main>
     <footer id="contact"><div className="wrap section">
-      <div className="sectionTitle"><h2><small>Chapter IV</small>Get in touch</h2><a href="#main" aria-label="Back to top"><ArrowUp/></a></div>
+      <div className="sectionTitle"><h2><small>Chapter V</small>Get in touch</h2><a href="#main" aria-label="Back to top"><ArrowUp/></a></div>
       <p>Interested in discussing a data engineering internship or one of my projects?</p>
       <div className="actions">
         <a href={'mailto:'+profile.email}><Mail size={18}/>{profile.email}</a>
