@@ -1,0 +1,118 @@
+/* One page size for the cover, contents, chapters and colophon. */
+#resume.wrap{max-width:1160px}
+#resume .sectionTitle{margin-bottom:18px}
+.reader .cover{
+  container-type:size;display:flex;align-items:center;justify-content:center;
+  gap:3%;padding:0 9% 0 12%;height:var(--sheet-height)
+}
+.openCover{
+  width:100%;height:84%;display:flex;flex-direction:column;justify-content:space-between;
+  color:#ffebba;gap:0;min-height:0
+}
+.openCover:hover{color:#fff5ce}
+.openCover .rose{height:34%;min-height:0}
+.openCover .coverTitle{font-size:min(15cqw,11.8cqh)}
+.openCover .edition,.openCover .coverNote{font-size:clamp(10px,min(3.5cqw,3cqh),15px)}
+.coverNote svg{width:18px;height:18px}
+.reader .cover .featured{
+  width:100%;padding:0;height:auto;min-height:0;background:transparent
+}
+.cover .featured h3{display:none}
+.cover .featured button{
+  border-color:#d5ae7090;color:#ffeaca;font-size:clamp(13px,3.8cqw,18px);
+  font-weight:normal;padding-block:min(1.5cqh,10px);gap:6px
+}
+.cover .featured button:hover{color:white;background:#fff2d811}
+.cover .featured button small{display:none}
+.cover:has(.featured) .openCover{height:54%}
+.cover:has(.featured) .coverTitle{font-size:min(12cqw,8cqh)}
+.cover:has(.featured) .rose{height:26%}
+.cover .featured svg{width:15px}
+.contents.subjects,.contents.continuation{background:var(--grain),linear-gradient(90deg,#c4a57e,#fcf1d5 9%,#faf0d8 96%,#e1c699)}
+.subjects>button{font-size:17px;font-style:italic}
+.subjects>button small{font-style:normal;font-weight:bold}
+.reader .contents:not(.cover .featured){padding-block:3%;gap:0}
+.typeset section h3{
+  display:flex;align-items:baseline;gap:10px;color:#74241f;
+  font-size:clamp(21px,1.8vw,26px);font-weight:700;letter-spacing:-.022em;
+  line-height:1.16;padding-bottom:6px;border-bottom:1px solid #b38e53a8
+}
+.typeset section h3:before{
+  content:"";width:8px;height:8px;background:#98672f;box-shadow:0 0 0 2px #f6e4ba,0 0 0 3px #bd9a5f;
+  flex:none;transform:translateY(-3px) rotate(45deg);margin-inline:4px
+}
+.typeset section p{margin-top:8px}
+.typeset a{max-width:100%;overflow-wrap:anywhere}
+.bookBar span{color:#f4d498;font:italic 14px Georgia,serif}
+.bookBar span:before{content:"";width:6px;height:6px;background:#ebc179;transform:rotate(45deg)}
+@media(max-width:959px){
+  #resume.wrap{max-width:680px}
+  .reader .contents:not(.cover .featured){padding-inline:6%}
+}
+@media(max-height:780px){
+  .typeset section h3{font-size:20px;padding-bottom:4px}
+  .reader .contents:not(.cover .featured)>button{padding-block:8px;font-size:16px}
+  .contents h3{margin:0 0 8px;font-size:28px}
+  .contents h3:after{display:none}
+  .reader .closing{gap:9px;padding:4%}
+}
+@media(max-height:650px){
+  .cover:has(.featured) .rose{display:none}
+  .cover:has(.featured) .openCover{height:48%}
+  .reader .contents:not(.cover .featured)>button{padding-block:5px;font-size:15px}
+  .indexNav{margin-top:2px}
+  .typeset section h3{font-size:19px}
+  .typeset section p{margin-top:5px}
+}
+@media(max-height:650px){
+  :is(#projects,#products),#resume{padding-top:0}
+  :is(#projects,#products) .sectionTitle,#resume .sectionTitle{height:32px;margin-bottom:3px}
+  :is(#projects,#products) .sectionTitle h2,#resume h1{font-size:23px}
+  :is(#projects,#products) .sectionTitle small,:is(#projects,#products):before{display:none}
+  #resume .sectionTitle a{padding:3px 10px}
+}
+
+.typeset .chapterName{
+  display:block;font-size:clamp(22px,2.05vw,30px);line-height:1.15;font-weight:normal;
+  padding:0 0 10px;margin:0;letter-spacing:-.025em;color:#47241b;
+}
+.chapterName span{font:italic .78em Georgia,serif;color:var(--accent);white-space:nowrap}
+.typeset .metric{
+  display:block;font-size:17px;color:#763121;line-height:1.35;
+  padding:7px 0;margin-bottom:12px;border-block:1px solid #b38e5380;
+}
+.typeset>div:has(.metric)+div>strong{display:block;font-size:17px;line-height:1.3}
+.typeset>div:has(.metric){padding-bottom:12px}
+.typeset figure .enlarge:hover{outline:2px solid var(--gold)}
+@media(min-width:960px){
+  .reader .directory{justify-content:flex-start;padding-top:min(10svh,90px)}
+  .reader .directory h3{font-size:clamp(30px,3vw,42px)}
+}
+@media(max-height:780px){
+  .reader .directory h3{font-size:26px}
+  .typeset .chapterName{font-size:22px;padding-bottom:7px}
+  .typeset .metric{font-size:16px;margin-bottom:8px}
+}
+@media(max-width:520px){
+  .typeset .metric{font-size:15px}
+  .typeset .chapterName{font-size:21px}
+}
+
+/* Give screenshots unused room on their page without changing measured page breaks. */
+.page.typeset:has(figure){display:flex;flex-direction:column}
+.page.typeset figure{display:flex;flex-direction:column;flex:1 0 auto}
+.page.typeset figure .enlarge{position:relative;flex:1 0 auto}
+.page.typeset figure img{position:absolute;inset:0}
+.typeset figure .enlarge{position:relative}
+.typeset figure .expand{position:absolute;right:4px;top:4px;padding:3px;color:#fff0cb;background:#532d20;border-radius:3px}
+.typeset figcaption{font-size:15px;line-height:1.35;margin-top:10px}
+.typeset figcaption strong{display:block;font-size:19px;line-height:1.2;color:#74241f;margin-bottom:5px}
+.typeset figcaption span{display:inline-block;color:#81512e;font:italic 14px Georgia,serif;padding-right:10px}
+@media(max-height:700px),(max-width:420px){
+  .typeset figcaption{font-size:14px;margin-top:6px}
+  .typeset figcaption strong{font-size:17px}
+}
+@media(max-height:610px){
+  .typeset figure .enlarge{height:85px}
+  .typeset figcaption{font-size:13px}
+}

@@ -1,0 +1,24 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files, logs & editor artifacts
+.tmp/
+resources/
+*.log
+.github/modernize/
+.DS_Store
+Thumbs.db
+
+# Generated test screenshots (keep README screenshots)
+docs/*.png
+!docs/home.png
+!docs/mobile.png
+
+# Python test cache
+__pycache__/
+*.py[cod]

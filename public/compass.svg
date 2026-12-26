@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -160 320 320" stroke="#bf904a" fill="none">
+<defs>
+<g id="ray"><path d="M0-150V-115M-3-124 0-132 3-124 0-116Z"/><path d="M0-112 13-15 0 0-13-15Z"/><path d="M0-112 13-15 0 0Z" fill="#bf904a"/></g>
+<g id="quadrant"><use href="#ray"/><use href="#ray" transform="rotate(45) scale(.72)"/>
+<path d="M32-92Q48-100 55-90T68-76M92-32Q100-48 90-55T76-68"/>
+<circle cx="40" cy="-96" r="3"/><circle cx="96" cy="-40" r="3"/></g></defs>
+<circle r="140"/><circle r="136"/><circle r="128" stroke-width="10" stroke-dasharray="1 4.0265"/><circle r="120"/>
+<circle r="100"/><circle r="96"/><circle r="85" stroke-dasharray="1 4"/>
+<circle r="68"/><circle r="38"/>
+<use href="#quadrant"/><use href="#quadrant" transform="rotate(90)"/><use href="#quadrant" transform="rotate(180)"/><use href="#quadrant" transform="rotate(270)"/>
+<circle r="13" fill="#bf904a"/><circle r="17"/></svg>

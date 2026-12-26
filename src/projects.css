@@ -1,0 +1,13 @@
+.empty,.toolGrid li{display:flex;align-items:center}
+.empty{gap:16px;margin-top:20px}
+.empty svg{color:var(--accent);flex:none}
+.toolGrid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);padding:0;gap:10px;margin:22px 0 0}
+.toolGrid li{gap:10px;padding:17px 10px;background:#fffbef66;font-size:14px;font-weight:600;border:1px solid var(--line);border-radius:12px}
+@media(max-width:650px){
+  .toolGrid{grid-template-columns:repeat(2,1fr)}
+  .toolGrid li{font-size:13px;gap:6px}
+  .toolGrid svg{width:19px}
+  .empty{align-items:flex-start}
+  .empty svg{margin-top:3px}
+
+}
